@@ -18,8 +18,4 @@ Daily coding practice, exercises, and mini-experiments as I build my foundation 
 | Day | Topic | File |
 | :--- | :--- | :--- |
 | Day 00 | Git setup & first Python script | `01-python-basics/day01.py` |
-| Day 01 | Learned Print() function | 1. `01-Python-Basics/01_print_function/q1_multi_data_print.py`
-2. `01-Python-Basics/01_print_function/q2_custom_separator.py`
-3. `01-Python-Basics/01_print_function/q3_date_formatter.py`
-4. `01-Python-Basics/01_print_function/q4_same_line_print.py`
-5. `01-Python-Basics/01_print_function/q5_reciept_header.py` |
+| Day 01 | Learned Print() function | 1. `01-Python-Basics/01_print_function/q1_multi_data_print.py`2. `01-Python-Basics/01_print_function/q2_custom_separator.py`3. `01-Python-Basics/01_print_function/q3_date_formatter.py`4. `01-Python-Basics/01_print_function/q4_same_line_print.py`5. `01-Python-Basics/01_print_function/q5_reciept_header.py` |
