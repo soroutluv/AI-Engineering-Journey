@@ -20,4 +20,4 @@ Daily coding practice, exercises, and mini-experiments as I build my foundation 
 | Day 00 | Git setup & first Python script | `01-python-basics/day01.py` |
 | Day 01 | Learned Print() function | `01-Python-Basics/01_print_function` |
 | Day 02 | Learned Data Types | `01-Python-Basics/02_Data_Types` |
-
+| Day 03 | Learned Comments | `01-Python-Basics/03-Comments`  |
