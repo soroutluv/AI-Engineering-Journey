@@ -21,4 +21,5 @@ Daily coding practice, exercises, and mini-experiments as I build my foundation 
 | Day 01 | Learned Print() function | `01-Python-Basics/01_print_function` |
 | Day 02 | Learned Data Types | `01-Python-Basics/02_Data_Types` |
 | Day 03 | Learned Comments | `01-Python-Basics/03-Comments`  |
-| Day 04 | Learned Variables | `01-Python-Basics/03-Variables` |
+| Day 04 | Learned Variables | `01-Python-Basics/04-Variables` |
+| Day 05 | Learned Keywords and Identifiers | `01-Python-Basics/05-Keyword-and-Identifiers` |
